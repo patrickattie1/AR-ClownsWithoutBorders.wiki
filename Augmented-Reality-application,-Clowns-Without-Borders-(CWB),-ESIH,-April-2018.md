@@ -21,6 +21,23 @@ https://play.google.com/store/apps/details?id=edu.esih.csf&hl=fr
 
 ![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4248.jpg)
 
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4261.jpg)
 
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4278.jpg)
 
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4318.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4322.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4333.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4335.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4342.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4347.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4517.jpg)
+
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4518.jpg)
 
