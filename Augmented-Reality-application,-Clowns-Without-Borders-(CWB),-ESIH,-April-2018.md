@@ -2,6 +2,8 @@
 
 This wiki will help the visitor understand the environment and context in which the CWB photo exhibition took place at Ecole Supérieure d'Infotronique d'Haïti took place in April 2018.
 
+Many organizations were present, including the French Embassy and the Canadian Embassy in Port au Prince, Haïti.
+
 Some information in the media can be found at:
 
 http://haitianhollywood.com/news/7866-haiti-technology-news-esih-publishes-first-augmented-reality-app.html
