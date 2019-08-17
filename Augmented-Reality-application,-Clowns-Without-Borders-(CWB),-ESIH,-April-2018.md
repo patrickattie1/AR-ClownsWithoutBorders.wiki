@@ -2,4 +2,11 @@ Welcome to the AR-ClownsWithoutBorders wiki!
 
 This wiki will help the visitor understand the environment and context in which the CWB photo exhibition took place at Ecole Supérieure d'Infotronique d'Haïti took place in April 2018.
 
+Some information in the media can be found at:
+http://haitianhollywood.com/news/7866-haiti-technology-news-esih-publishes-first-augmented-reality-app.html
+https://www.clownssansfrontieres.ca/nos-actions/historique-et-realisation/
+
+L'application sur le Google Play Store: 
+https://play.google.com/store/apps/details?id=edu.esih.csf&hl=fr
+
 
