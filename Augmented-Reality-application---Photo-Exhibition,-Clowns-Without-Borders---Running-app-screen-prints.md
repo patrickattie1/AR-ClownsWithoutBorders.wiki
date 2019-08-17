@@ -10,3 +10,5 @@ For more information, email to: patrick.attie@esih.edu
 **## After "Commencer" is clicked**
 ![After "Commencer" is clicked](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/PhotosAppScreenPrints/Capture2.PNG)
 
+**## Augmentation example 1**
+![Augmentation example 1](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/PhotosAppScreenPrints/Capture3.PNG)
