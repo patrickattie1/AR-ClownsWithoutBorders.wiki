@@ -6,6 +6,8 @@ Some information in the media can be found at:
 
 http://haitianhollywood.com/news/7866-haiti-technology-news-esih-publishes-first-augmented-reality-app.html
 
+and:
+
 https://www.clownssansfrontieres.ca/nos-actions/historique-et-realisation/
 
 L'application sur le Google Play Store: 
