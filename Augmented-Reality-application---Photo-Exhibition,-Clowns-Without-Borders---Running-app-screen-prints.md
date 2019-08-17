@@ -1,0 +1,9 @@
+**SCREEN PRINTS OF THE RUNNING APP:**
+
+Those screen prints have been shot by running the application from the desktop computer on which the Unity project is installed, and displaying the target images from a tablet device in from of the desktop's camera.
+
+For more information, email to: patrick.attie@esih.edu
+
+Start screen
+![Start screen](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/PhotosAppScreenPrints/Capture1.PNG)
+
