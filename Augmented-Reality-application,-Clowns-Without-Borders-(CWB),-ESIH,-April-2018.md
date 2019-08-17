@@ -17,9 +17,9 @@ https://play.google.com/store/apps/details?id=edu.esih.csf&hl=fr
 
 ![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4192_2.jpg)
 
-![ESIH - CWB - April 2018](https://github.com/patrickattie1/ARClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4239.jpg)
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4239.jpg)
 
-![ESIH - CWB - April 2018](https://github.com/patrickattie1/ARClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4248.jpg)
+![ESIH - CWB - April 2018](https://github.com/patrickattie1/AR-ClownsWithoutBorders/blob/master/ExhibitionPhotos/IMG_4248.jpg)
 
 
 
